@@ -1,0 +1,6 @@
+repo commit: ee809b37c457fa1ed6d27fb305f37504ccf65e9c (+ 37 uncommitted changes at smoke-test time)
+python: Python 3.10.12
+HiGHS 1.15.1 | SB3 2.4.1 | sb3-contrib 2.4.0 | torch 2.5.1 | numpy 2.2.6 | gymnasium 1.0.0
+VM CPU: aarch64, vendor Apple, 4 vCPU (Linux VM on Apple silicon; chip model not exposed)
+cloud CPU (exp3 MILP): Intel Xeon @ 2.80GHz, 2 vCPU, HiGHS 1.15.1, Python 3.11.15
+UnitCommitment.jl: not used (constraint written from its formulation)
