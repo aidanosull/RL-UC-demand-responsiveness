@@ -6,6 +6,6 @@ export INIT_MODEL=budget_runs/stageD/bc_milp_rel.zip REWARD_BASELINE=budget_runs
 export CKPT_LIST=25000,50000,75000,100000,108032,200000,300000,400000,500000,600000,700000,800000,900000,1000000
 JOBS=("$@"); for job in "${JOBS[@]}"; do set -- $job; E=${1/./p}; L=$O/M_milp_la_eps${E}_v3_sp3000_seed$2.log
   grep -q "DONE" $L 2>/dev/null && continue
-  ( NOISE_EPS=$1 TAG_SUFFIX=_eps$E timeout 172 $HOME/rlenv/bin/python -u experiments/revision/common/train_rev.py M_milp_la v3_sp3000 $2 ${TOTAL:-1000000} $O $B 2>&1 | grep -E '^\[|Error|Traceback' >> $L ) &
+  ( BLOCK_PER_ENV=576 NOISE_EPS=$1 TAG_SUFFIX=_eps$E timeout 172 $HOME/rlenv/bin/python -u experiments/revision/common/train_rev.py M_milp_la v3_sp3000 $2 ${TOTAL:-1000000} $O $B 2>&1 | grep -E '^\[|Error|Traceback' >> $L ) &
 done; wait
 for job in "${JOBS[@]}"; do set -- $job; E=${1/./p}; tail -1 $O/M_milp_la_eps${E}_v3_sp3000_seed$2.log | cut -c1-200; done

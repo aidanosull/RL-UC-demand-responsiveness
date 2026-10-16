@@ -29,7 +29,7 @@ cname, envcfg, seed, total, outdir = sys.argv[1], sys.argv[2], int(sys.argv[3]),
 budget_s = float(sys.argv[6]) if len(sys.argv) > 6 else 1e9
 C = cfg(cname); ver, sp = envcfg.split("_sp"); sp = int(sp); outdir.mkdir(parents=True, exist_ok=True)
 tag = f"{cname}{os.environ.get('TAG_SUFFIX', '')}_{envcfg}_seed{seed}"; nE = C["n_envs"]
-BLOCK = nE * 2304                                    # per-env steps multiple of 256 (rollout) and 72 (episode)
+BLOCK = nE * int(os.environ.get("BLOCK_PER_ENV", "2304"))   # revision: smaller blocks (multiple of 72 and n_steps) = finer pause points, same training                                    # per-env steps multiple of 256 (rollout) and 72 (episode)
 CK = int(os.environ.get("CKPT_EVERY", "50000")); CKPTS = sorted(set([108032] + list(range(CK, total + 1, CK))))
 CKPTS = [int(x) for x in os.environ["CKPT_LIST"].split(",")] if os.environ.get("CKPT_LIST") else CKPTS
 state_zip, state_pkl, norm_pkl = outdir / f"state_{tag}.zip", outdir / f"state_{tag}.pkl", outdir / f"state_{tag}_vecnorm.pkl"
