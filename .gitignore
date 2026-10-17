@@ -426,3 +426,17 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Benchmark data (EPRI, not public) and experiment outputs: never commit
+rl_ready_competition_data/
+starting_kit_ai-uc_v2_warm-up/
+budget_runs/
+experiments/revision/**/*.csv
+experiments/revision/**/*.npy
+experiments/revision/**/*.npz
+experiments/revision/**/*.zip
+experiments/revision/**/*.pkl
+experiments/revision/**/runs/
+experiments/revision/**/smoke/
+experiments/revision/**/results*/
+*.pkl

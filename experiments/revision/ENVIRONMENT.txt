@@ -1,4 +1,4 @@
-repo commit: ee809b37c457fa1ed6d27fb305f37504ccf65e9c (+ 37 uncommitted changes at smoke-test time)
+repo commit: training launched at 79f79121efbb55406af34322c1fb7b9311db3f12 (branch revision-experiments); analysis code at 9dfa996d9676a90d17365d660401d331efc4f8d9
 python: Python 3.10.12
 HiGHS 1.15.1 | SB3 2.4.1 | sb3-contrib 2.4.0 | torch 2.5.1 | numpy 2.2.6 | gymnasium 1.0.0
 VM CPU: aarch64, vendor Apple, 4 vCPU (Linux VM on Apple silicon; chip model not exposed)
