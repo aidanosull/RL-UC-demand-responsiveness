@@ -1,5 +1,8 @@
 # RL-UC-demand-responsiveness
 
+> **Energy and AI paper.** This repository also contains the code, checkpoints and results for *Why reinforcement learning over-commits in unit commitment, and how imitation and conservative fine-tuning close most of the gap* (M. D. Pramita, A. O'Sullivan; submitted to Energy and AI). See **[REPRODUCE.md](REPRODUCE.md)** for how to reproduce every table and figure. It extends the MSc code of Maharani Devira Pramita (original repository: https://github.com/devipramita/RL-UC-demand-responsiveness); the sections below describe that original work.
+
+
 Cost and feasibility conceal demand-blind scheduling in reinforcement learning for unit commitment
 
 Tabular Q-Learning, DQN and PPO are trained on the 51-generator EPRI AI-ccelerating Unit Commitment benchmark. The paper shows that optimality ratio and demand fulfilment cannot tell a scheduling policy from a constant fleet, and proposes *demand responsiveness* (within-episode Pearson correlation between committed generator count and net demand) as a diagnostic.

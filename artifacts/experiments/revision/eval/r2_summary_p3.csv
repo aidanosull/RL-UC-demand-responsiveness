@@ -1,0 +1,3 @@
+policy,family,path,n,OR_median,pen_median,ful,units,rho,unserved,feasible,starts,shutdowns,sd_viol,sd_viol_inst
+A0_mask_clean_econ_v3_sp3000_seed44 val@650k,A0_mask_clean_econ,experiments/revision/exp2_clean_scratch/runs/ppo_A0_mask_clean_econ_v3_sp3000_seed44_650000,100,1.511470248918326,1.6411062458016257,99.95758997175142,28.26361111111112,0.8601008888182587,66.57712302877799,79,227.79,210.77,8.84,92
+A0_mask_R2 s43 final@1000k,A0_mask_R2,budget_runs/stageA/ppo_A0_mask_v3_sp3000_seed43_1000000,100,1.4847407980107405,1.979520828047169,99.82701537736135,24.989861111111114,0.8451267585337437,305.57614208858706,34,175.16,162.53,15.29,100

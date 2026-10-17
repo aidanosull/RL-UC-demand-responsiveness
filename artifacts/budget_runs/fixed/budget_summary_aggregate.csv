@@ -1,0 +1,9 @@
+,,test_rho,test_rho,test_OR_median,test_OR_median,test_fulfilment_pct,test_fulfilment_pct,test_mean_online,test_mean_online,test_spill_MWh,test_spill_MWh,test_unserved_MWh,test_unserved_MWh
+,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+config,point,,,,,,,,,,,,
+v2_sp1000,108k (paper budget),0.407,0.025,1.83,0.067,99.49,0.266,33.421,2.897,34125.783,6850.072,917.005,435.607
+v2_sp1000,1M (final),0.809,0.077,1.68,0.07,99.484,0.144,28.849,1.182,13254.532,5154.081,886.439,149.77
+v2_sp1000,val-selected,0.832,0.073,1.691,0.028,99.478,0.213,29.761,0.99,12769.009,5271.903,937.015,341.424
+v3_sp3000,108k (paper budget),0.697,0.03,1.804,0.138,99.006,1.364,32.033,5.645,25442.993,16753.406,2171.622,2993.127
+v3_sp3000,1M (final),0.848,0.035,1.667,0.024,99.595,0.127,27.871,2.117,14752.271,1061.276,734.486,156.027
+v3_sp3000,val-selected,0.87,0.009,1.715,0.026,99.722,0.042,28.691,1.533,13229.899,822.873,550.261,66.418
