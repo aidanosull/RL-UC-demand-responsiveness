@@ -1,0 +1,63 @@
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] init from /sessions/rcw-017r9teod7t7iafey1mnva3v/RL-UC-demand-responsiveness/budget_runs/stageB/bc_init.zip | {'mask': True, 'norm': False, 'n_envs': 8, 'net': [64, 64], 'n_steps': 32, 'batch_size': 64, 'lr': 0.0003, 'lr_decay': False, 'ent_coef': 0.0, 'clip': 0.1, 'n_epochs': 10, 'gamma': 0.99}
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 25000 | val ORpen 2.541 | test OR 1.143 ful 99.65 on 13.6 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 50000 | val ORpen 2.667 | test OR 1.160 ful 99.68 on 14.3 rho 0.97
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 75000 | val ORpen 2.766 | test OR 1.154 ful 99.64 on 14.1 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] PAUSED at 96768 after 113s
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] resumed at 96768
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 100000 | val ORpen 2.756 | test OR 1.145 ful 99.62 on 13.6 rho 0.97
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 108032 | val ORpen 2.533 | test OR 1.161 ful 99.67 on 14.0 rho 0.97
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 125000 | val ORpen 2.790 | test OR 1.129 ful 99.57 on 13.5 rho 0.98
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 150000 | val ORpen 2.993 | test OR 1.173 ful 99.65 on 14.4 rho 0.97
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 175000 | val ORpen 2.914 | test OR 1.173 ful 99.59 on 14.4 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] PAUSED at 175104 after 115s
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] resumed at 175104
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 200000 | val ORpen 3.001 | test OR 1.166 ful 99.53 on 14.3 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 225000 | val ORpen 2.934 | test OR 1.179 ful 99.59 on 14.8 rho 0.97
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 250000 | val ORpen 2.781 | test OR 1.192 ful 99.62 on 15.2 rho 0.95
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] PAUSED at 271872 after 114s
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] resumed at 271872
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 275000 | val ORpen 2.836 | test OR 1.199 ful 99.61 on 15.6 rho 0.94
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 300000 | val ORpen 2.786 | test OR 1.162 ful 99.55 on 14.6 rho 0.95
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 325000 | val ORpen 2.726 | test OR 1.174 ful 99.64 on 14.8 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 350000 | val ORpen 2.838 | test OR 1.183 ful 99.62 on 15.3 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] PAUSED at 359424 after 111s
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] resumed at 359424
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 375000 | val ORpen 2.810 | test OR 1.169 ful 99.65 on 14.8 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 400000 | val ORpen 2.722 | test OR 1.264 ful 99.65 on 18.1 rho 0.95
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 425000 | val ORpen 2.747 | test OR 1.213 ful 99.64 on 16.4 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 450000 | val ORpen 2.857 | test OR 1.206 ful 99.66 on 16.3 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] PAUSED at 451584 after 119s
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] resumed at 451584
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 475000 | val ORpen 2.725 | test OR 1.196 ful 99.62 on 15.7 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 500000 | val ORpen 2.849 | test OR 1.188 ful 99.65 on 15.3 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 525000 | val ORpen 2.748 | test OR 1.190 ful 99.65 on 15.5 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 550000 | val ORpen 2.884 | test OR 1.214 ful 99.64 on 16.3 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] PAUSED at 552960 after 118s
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] resumed at 552960
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 575000 | val ORpen 2.733 | test OR 1.178 ful 99.63 on 15.1 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 600000 | val ORpen 2.828 | test OR 1.195 ful 99.65 on 15.6 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 625000 | val ORpen 3.042 | test OR 1.166 ful 99.60 on 15.0 rho 0.97
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 650000 | val ORpen 2.927 | test OR 1.183 ful 99.63 on 15.6 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] PAUSED at 654336 after 116s
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] resumed at 654336
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 675000 | val ORpen 3.043 | test OR 1.157 ful 99.59 on 14.8 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 700000 | val ORpen 2.983 | test OR 1.169 ful 99.66 on 15.0 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 725000 | val ORpen 3.022 | test OR 1.187 ful 99.62 on 15.2 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 750000 | val ORpen 3.404 | test OR 1.168 ful 99.59 on 14.9 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] PAUSED at 755712 after 112s
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] resumed at 755712
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 775000 | val ORpen 2.713 | test OR 1.199 ful 99.67 on 15.4 rho 0.95
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 800000 | val ORpen 2.893 | test OR 1.214 ful 99.55 on 15.9 rho 0.94
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 825000 | val ORpen 2.892 | test OR 1.206 ful 99.62 on 15.7 rho 0.95
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 850000 | val ORpen 2.857 | test OR 1.174 ful 99.59 on 14.8 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] PAUSED at 852480 after 112s
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] resumed at 852480
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 875000 | val ORpen 2.700 | test OR 1.191 ful 99.63 on 15.5 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 900000 | val ORpen 2.866 | test OR 1.200 ful 99.65 on 15.8 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 925000 | val ORpen 3.020 | test OR 1.169 ful 99.62 on 15.0 rho 0.97
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 950000 | val ORpen 2.991 | test OR 1.176 ful 99.64 on 15.1 rho 0.97
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] PAUSED at 958464 after 113s
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] resumed at 958464
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 975000 | val ORpen 2.735 | test OR 1.224 ful 99.66 on 16.4 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] 1000000 | val ORpen 2.747 | test OR 1.184 ful 99.65 on 15.4 rho 0.96
+[B3_bc_ft_ent0_cliponly_v3_sp3000_seed43] DONE at 1000192 after 43s

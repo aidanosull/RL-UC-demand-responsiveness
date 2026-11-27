@@ -1,0 +1,8 @@
+,q_behaviour,q_behaviour,q_eff_behaviour,q_eff_behaviour,greedy_fleet_on_behaviour_states,greedy_fleet_on_behaviour_states,executed_fleet,executed_fleet,pred_exec_fleet_at_qeff,pred_exec_fleet_at_qeff,pred_intended_fleet_at_qeff,pred_intended_fleet_at_qeff
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+eps_inj,,,,,,,,,,,,
+0.0,0.024,0.0,0.024,0.0,14.269,0.418,14.421,0.211,15.907,0.024,15.368,0.019
+0.02,0.028,0.005,0.047,0.004,16.69,0.294,17.367,0.268,17.785,0.359,16.883,0.291
+0.05,0.032,0.004,0.079,0.003,17.436,0.157,18.523,0.169,20.496,0.284,19.505,0.279
+0.1,0.042,0.002,0.134,0.001,18.368,0.988,20.174,0.756,23.611,0.055,22.872,0.067
+0.2,0.072,0.012,0.243,0.007,20.728,2.25,22.998,1.27,,,,

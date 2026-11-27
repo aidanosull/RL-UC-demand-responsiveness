@@ -1,0 +1,9 @@
+count x 42
+count x 43
+count x 44
+b2 lronly 42
+b2 cliponly 42
+b2 lronly 43
+b2 cliponly 43
+b2 lronly 44
+b2 cliponly 44

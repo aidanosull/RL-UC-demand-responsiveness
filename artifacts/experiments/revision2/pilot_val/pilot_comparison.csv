@@ -1,0 +1,10 @@
+config,split,n,fixed_pct,sp_geo,gap_mean,gap_max,solved
+bc_fix,validation,25,91.353,37.597,14.503,54.393,100.0
+bc_fixoff,validation,25,72.672,11.306,11.389,54.345,100.0
+none,validation,25,0.0,1.0,0.742,15.552,68.0
+ppo_fix,validation,25,89.827,44.758,2.827,12.494,100.0
+ppo_fixoff,validation,25,68.644,3.585,0.594,11.653,96.0
+bc_fix,test_first20,20,91.417,53.387,2.628,21.487,100.0
+none,test_first20,20,0.0,1.0,8.709,68.784,45.0
+ppo_fix,test_first20,20,89.555,57.58,1.539,12.156,100.0
+ppo_fixoff,test_first20,20,64.397,6.504,0.101,0.704,100.0

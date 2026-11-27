@@ -1,0 +1,3 @@
+policy,family,path,n,OR_median,pen_median,ful,units,rho,unserved,feasible,starts,shutdowns,sd_viol,sd_viol_inst
+A0_mask_clean_lookahead_obsprev_v3_sp3000_seed43 val@800k,A0_mask_clean_lookahead_obsprev,experiments/revision2/obs_prev/runs/ppo_A0_mask_clean_lookahead_obsprev_v3_sp3000_seed43_800000,100,1.4998809006598453,1.5970548596713119,99.98935376542555,28.607916666666668,0.8258366009993674,14.607840044474738,95,227.88,209.79,13.01,100
+M_milp_la_obsprev_v3_sp3000_seed42 val@200k,M_milp_la_obsprev,experiments/revision2/obs_prev/runs/ppo_M_milp_la_obsprev_v3_sp3000_seed42_200000,100,1.1207216161192213,1.1484420586733934,99.98681428736786,14.625694444444441,0.9558651455789652,19.148658325495834,79,37.37,32.98,1.15,41

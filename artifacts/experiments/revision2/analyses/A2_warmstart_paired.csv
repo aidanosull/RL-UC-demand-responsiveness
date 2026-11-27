@@ -1,0 +1,15 @@
+comparison,metric,diff_pp,ci_lo,ci_hi
+"PPO fixing vs imitation-only matched count, fo001",mean cost above best (pp),-0.05,-0.189,0.017
+per-seed PPO ppo42_fo001,mean / p95 / max gap (%),0.099,0.385,0.602
+per-seed PPO ppo43_fo001,mean / p95 / max gap (%),0.127,0.518,1.084
+per-seed PPO ppo44_fo001,mean / p95 / max gap (%),0.065,0.193,0.575
+per-seed imitation bcm0_fo001,mean / p95 / max gap (%),0.098,0.297,1.097
+per-seed imitation bcm1_fo001,mean / p95 / max gap (%),0.227,0.42,8.907
+per-seed imitation bcm2_fo001,mean / p95 / max gap (%),0.116,0.4,1.174
+"PPO fixing vs imitation-only matched count, fo02",mean cost above best (pp),-0.41,-1.011,-0.035
+per-seed PPO ppo42_fo02,mean / p95 / max gap (%),0.153,0.522,0.894
+per-seed PPO ppo43_fo02,mean / p95 / max gap (%),0.203,0.675,1.78
+per-seed PPO ppo44_fo02,mean / p95 / max gap (%),0.203,0.423,4.487
+per-seed imitation bcm0_fo02,mean / p95 / max gap (%),0.484,0.7,27.876
+per-seed imitation bcm1_fo02,mean / p95 / max gap (%),0.848,3.583,27.887
+per-seed imitation bcm2_fo02,mean / p95 / max gap (%),0.455,0.804,15.683

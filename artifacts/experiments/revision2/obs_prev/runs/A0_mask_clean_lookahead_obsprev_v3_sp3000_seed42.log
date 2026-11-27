@@ -1,0 +1,61 @@
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] fresh start {'mask': True, 'norm': False, 'n_envs': 8, 'net': [64, 64], 'n_steps': 32, 'batch_size': 64, 'lr': 0.0003, 'lr_decay': False, 'ent_coef': 0.01, 'clip': 0.2, 'n_epochs': 10, 'gamma': 0.99}
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 50000 | val ORpen 4.572 | test OR 1.643 ful 100.00 on 31.8 rho 0.37
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 50688 after 112s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 50688
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 100000 | val ORpen 3.019 | test OR 1.536 ful 100.00 on 29.4 rho 0.90
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 101376 after 116s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 101376
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 108032 | val ORpen 3.100 | test OR 1.464 ful 99.96 on 26.2 rho 0.89
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 150000 | val ORpen 3.282 | test OR 1.502 ful 99.98 on 28.7 rho 0.88
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 152064 after 133s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 152064
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 200000 | val ORpen 2.950 | test OR 1.573 ful 99.93 on 27.4 rho 0.89
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 207360 after 114s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 207360
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 250000 | val ORpen 3.373 | test OR 1.657 ful 100.00 on 32.4 rho 0.82
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 262656 after 116s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 262656
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 300000 | val ORpen 3.094 | test OR 1.544 ful 99.86 on 26.1 rho 0.87
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 317952 after 111s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 317952
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 350000 | val ORpen 3.607 | test OR 1.559 ful 99.98 on 28.1 rho 0.81
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 368640 after 115s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 368640
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 400000 | val ORpen 3.621 | test OR 1.525 ful 99.61 on 25.9 rho 0.85
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 419328 after 114s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 419328
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 450000 | val ORpen 2.940 | test OR 1.520 ful 99.99 on 27.9 rho 0.85
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 470016 after 116s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 470016
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 500000 | val ORpen 2.853 | test OR 1.549 ful 100.00 on 28.8 rho 0.86
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 516096 after 111s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 516096
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 550000 | val ORpen 2.700 | test OR 1.535 ful 99.99 on 27.2 rho 0.90
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 566784 after 116s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 566784
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 600000 | val ORpen 2.920 | test OR 1.544 ful 100.00 on 28.8 rho 0.81
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 612864 after 112s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 612864
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 650000 | val ORpen 2.601 | test OR 1.478 ful 99.99 on 27.7 rho 0.86
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 663552 after 116s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 663552
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 700000 | val ORpen 2.812 | test OR 1.523 ful 100.00 on 28.3 rho 0.90
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 714240 after 117s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 714240
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 750000 | val ORpen 2.820 | test OR 1.507 ful 100.00 on 29.3 rho 0.90
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 764928 after 115s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 764928
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 800000 | val ORpen 2.826 | test OR 1.507 ful 100.00 on 26.9 rho 0.87
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 811008 after 111s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 811008
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 850000 | val ORpen 3.311 | test OR 1.595 ful 100.00 on 31.3 rho 0.71
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 861696 after 117s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 861696
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 900000 | val ORpen 3.117 | test OR 1.599 ful 100.00 on 29.8 rho 0.79
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 907776 after 117s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 907776
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 950000 | val ORpen 2.997 | test OR 1.563 ful 99.97 on 29.4 rho 0.83
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] PAUSED at 953856 after 111s
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] resumed at 953856
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] 1000000 | val ORpen 3.382 | test OR 1.597 ful 100.00 on 31.0 rho 0.82
+[A0_mask_clean_lookahead_obsprev_v3_sp3000_seed42] DONE at 1000192 after 111s

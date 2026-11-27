@@ -1,0 +1,4 @@
+group,name,path,eps
+econ,clean scratch econ s42 val,experiments/revision/exp2_clean_scratch/runs/ppo_A0_mask_clean_econ_v3_sp3000_seed42_1000000,0.0
+econ,clean scratch econ s43 val,experiments/revision/exp2_clean_scratch/runs/ppo_A0_mask_clean_econ_v3_sp3000_seed43_1000000,0.0
+econ,clean scratch econ s44 val,experiments/revision/exp2_clean_scratch/runs/ppo_A0_mask_clean_econ_v3_sp3000_seed44_650000,0.0

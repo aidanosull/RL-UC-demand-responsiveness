@@ -441,3 +441,7 @@ FodyWeavers.xsd
 # the curated results and checkpoints in artifacts/ are tracked
 !/artifacts/
 !/artifacts/**
+
+# macOS and EPRI data (never commit)
+.DS_Store
+unit_limits.csv

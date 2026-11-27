@@ -1,6 +1,6 @@
 # Reproducing the Energy and AI paper
 
-*Why reinforcement learning over-commits in unit commitment, and how imitation and conservative fine-tuning close most of the gap* (submitted to Energy and AI): results on the 51-unit EPRI AI-ccelerating Unit Commitment benchmark.
+*Reinforcement learning on the EPRI AI-ccelerating Unit Commitment benchmark: diagnosing over-commitment and guiding MILP with learned policies* (submitted to Energy and AI): results on the 51-unit EPRI AI-ccelerating Unit Commitment benchmark.
 
 Everything except the benchmark data is in this repository. Two routes:
 
@@ -20,13 +20,13 @@ Solver: HiGHS 1.15.1 through `highspy`, always on one thread.
 
 The EPRI starting kit is not redistributable. Obtain it from EPRI and place `Train_Data` at `starting_kit_ai-uc_v2_warm-up/Train_Data`. Run `notebooks/00_prepare_dataset_and_eda.ipynb` once; it writes `rl_ready_competition_data/`.
 
-`scripts/_uc_core.py` loads 300 training, 25 validation and 100 test instances from `rl_ready_competition_data/train/` with fixed seeds (42 / 43 / 99). The test set is disjoint from training and validation; validation uses the Q4 instances of 2026–2029. All scripts run from the repository root with `UC_MODELS_DIR=notebooks`.
+The instance identifiers of each split are listed in `splits/train_ids.txt`, `splits/validation_ids.txt` and `splits/test_ids.txt`, in the order the code uses them (test instance *n* in the paper is line *n* + 1 of `test_ids.txt`). `scripts/_uc_core.py` loads 300 training, 25 validation and 100 test instances from `rl_ready_competition_data/train/` with fixed seeds (42 / 43 / 99). The test set is disjoint from training and validation; validation uses the Q4 instances of 2026–2029. All scripts run from the repository root with `UC_MODELS_DIR=notebooks`.
 
 ## 3. Route A: from saved results
 
 `artifacts/` mirrors the working layout:
 - `artifacts/budget_runs/` holds the training curves, the evaluated checkpoints (best-validation and final of every run), the imitation-only models, the final DQN networks, the reference MILP commitments (`stage0/u_*.npy`), the MILP demonstrations and baselines, and all evaluation CSVs.
-- `artifacts/experiments/revision/` holds the same for the revision experiments.
+- `artifacts/experiments/revision/` and `artifacts/experiments/revision2/` hold the same for the revision experiments (training curves and logs, evaluated checkpoints, per-instance and summary CSVs).
 
 ```bash
 ln -s artifacts/budget_runs budget_runs                 # or copy
@@ -63,6 +63,18 @@ All evaluations use the 100 unseen test instances and the 4 h look-ahead dispatc
 | Summary figure and graphical abstract | `paper_figures/fig_summary.py` (`ga` for the graphical abstract) | — | |
 
 Full results and deviations for the revision experiments: `experiments/revision/REVISION_RESULTS.md`; software versions and hardware: `experiments/revision/ENVIRONMENT.txt`.
+| Revision 2: previous outputs observed (Table 6, Table F1) | `experiments/revision2/obs_prev/v3p.py`, `train_rev2.py`, `stageD_bc_v3p.py`, `eval_rev2.py`, `summarise_obsprev.py`; ramp binding `ramp_binding.py` | `experiments/revision2/obs_prev/drive.sh` | `experiments/revision2/obs_prev/` |
+| Revision 2: γ = 1 and one-factor decomposition (Tables 6, F1, F2) | `experiments/revision2/obs_prev/train_rev2.py` with `CFG_OVERRIDE`; `factors/summarise_factors.py` | `experiments/revision2/factors/drive.sh` | `experiments/revision2/factors/` |
+| Revision 2: like-for-like noise (Tables D2, D3; Figs. 3b, 4a) and capacity-weighted noise | `experiments/revision2/noise/behav_noise.py`, `rule_noise_sim.py`, `noise_summary.py`, `behav_capnoise.py` | — | `experiments/revision2/noise/` |
+| Revision 2: unserved-energy distributions, paired bootstrap, MILP replay, runtimes (Tables F3, F4, G3) | `experiments/revision2/analyses/analyses.py` | — | `experiments/revision2/analyses/` |
+| Revision 2: demand adequacy of fixing and control re-solves (Table 8) | `experiments/revision2/table8_adequacy/warm_adequacy.py`, `check_adequacy.py`, `summarise_adequacy.py` | `run.sh`, `run_check.sh` | `experiments/revision2/table8_adequacy/` |
+| Revision 2: pilot on validation, held-out 80 (Tables G1, G2) | `experiments/revision2/pilot_val/`, `experiments/revision2/heldout80/table8_heldout.py` | `pilot_val/run.sh` | same folders |
+| Revision 2: dispatch window on validation, R0 re-evaluation (Table C1) | `experiments/revision2/dispatch_val/window_val.py`, `experiments/revision2/r0/r0_eval.py`, `summarise_r0.py` | — | same folders |
+| Revision 3: fleet-size action agent | `experiments/revision2/count/train_count.py`; evaluation `experiments/revision2/eval3/eval3.py` | `count/run.sh`, `drive3.sh` | `experiments/revision2/count/`, `eval3/` |
+| Revision 3: B2 settings separated | `experiments/revision2/obs_prev/train_rev2.py` with `CFG_OVERRIDE` | `b2split/run.sh`, `drive3.sh` | `experiments/revision2/b2split/`, `eval3/` |
+| Revision 3: nearest-neighbour supervised fixing | `experiments/revision2/knn/knn_predict.py`, `knn_fix.py` | `knn/run_knn.sh` | `experiments/revision2/knn/` |
+| Revision 3: 600 s reference solves and performance profile | `experiments/revision2/table8_adequacy/long600.py`; `experiments/revision2/long600/profile.py` | — | `experiments/revision2/long600/` |
+| Revised Figs. 3–6 | `paper_figures/make_figs_rev.py` | — | `paper_figures/rev/` |
 
 ## 5. Route B notes
 

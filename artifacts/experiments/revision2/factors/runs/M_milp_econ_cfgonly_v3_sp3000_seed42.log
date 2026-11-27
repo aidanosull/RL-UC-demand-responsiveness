@@ -1,0 +1,53 @@
+[M_milp_econ_cfgonly_v3_sp3000_seed42] init from budget_runs/stageD/bc_milp_std.zip | {'mask': True, 'norm': False, 'n_envs': 16, 'net': [64, 64], 'n_steps': 72, 'batch_size': 288, 'lr': 0.0001, 'lr_decay': False, 'ent_coef': 0.0, 'clip': 0.1, 'n_epochs': 10, 'gamma': 0.99}
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 25000 | val ORpen 2.553 | test OR 1.101 ful 99.76 on 13.5 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 50000 | val ORpen 2.084 | test OR 1.109 ful 99.90 on 13.9 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 75000 | val ORpen 2.086 | test OR 1.113 ful 99.93 on 14.0 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 100000 | val ORpen 1.954 | test OR 1.116 ful 99.94 on 14.1 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 108032 | val ORpen 2.029 | test OR 1.116 ful 99.96 on 14.2 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 125000 | val ORpen 1.998 | test OR 1.119 ful 99.95 on 14.3 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 150000 | val ORpen 2.004 | test OR 1.115 ful 99.95 on 14.1 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 175000 | val ORpen 1.960 | test OR 1.117 ful 99.94 on 14.1 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] PAUSED at 175104 after 118s
+[M_milp_econ_cfgonly_v3_sp3000_seed42] resumed at 175104
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 200000 | val ORpen 2.043 | test OR 1.115 ful 99.95 on 14.1 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 225000 | val ORpen 1.941 | test OR 1.116 ful 99.96 on 14.2 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 250000 | val ORpen 1.952 | test OR 1.116 ful 99.95 on 14.2 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 275000 | val ORpen 1.940 | test OR 1.114 ful 99.96 on 14.2 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 300000 | val ORpen 1.934 | test OR 1.117 ful 99.96 on 14.4 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 325000 | val ORpen 1.998 | test OR 1.114 ful 99.95 on 14.3 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 350000 | val ORpen 1.937 | test OR 1.118 ful 99.97 on 14.4 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] PAUSED at 350208 after 116s
+[M_milp_econ_cfgonly_v3_sp3000_seed42] resumed at 350208
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 375000 | val ORpen 1.933 | test OR 1.118 ful 99.96 on 14.3 rho 0.97
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 400000 | val ORpen 1.933 | test OR 1.120 ful 99.96 on 14.3 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 425000 | val ORpen 1.899 | test OR 1.119 ful 99.96 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 450000 | val ORpen 1.932 | test OR 1.121 ful 99.97 on 14.5 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 475000 | val ORpen 2.001 | test OR 1.119 ful 99.94 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 500000 | val ORpen 1.893 | test OR 1.119 ful 99.96 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 525000 | val ORpen 1.889 | test OR 1.118 ful 99.96 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] PAUSED at 525312 after 112s
+[M_milp_econ_cfgonly_v3_sp3000_seed42] resumed at 525312
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 550000 | val ORpen 2.002 | test OR 1.119 ful 99.95 on 14.5 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 575000 | val ORpen 1.982 | test OR 1.114 ful 99.92 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 600000 | val ORpen 1.887 | test OR 1.117 ful 99.96 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 625000 | val ORpen 1.897 | test OR 1.114 ful 99.96 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 650000 | val ORpen 1.896 | test OR 1.113 ful 99.95 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 675000 | val ORpen 2.043 | test OR 1.112 ful 99.95 on 14.2 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 700000 | val ORpen 1.998 | test OR 1.115 ful 99.95 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] PAUSED at 700416 after 111s
+[M_milp_econ_cfgonly_v3_sp3000_seed42] resumed at 700416
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 725000 | val ORpen 2.000 | test OR 1.116 ful 99.95 on 14.5 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 750000 | val ORpen 2.048 | test OR 1.115 ful 99.92 on 14.3 rho 0.95
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 775000 | val ORpen 2.056 | test OR 1.116 ful 99.95 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 800000 | val ORpen 1.899 | test OR 1.117 ful 99.95 on 14.4 rho 0.95
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 825000 | val ORpen 1.893 | test OR 1.119 ful 99.96 on 14.6 rho 0.95
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 850000 | val ORpen 2.014 | test OR 1.116 ful 99.94 on 14.5 rho 0.95
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 875000 | val ORpen 2.046 | test OR 1.114 ful 99.93 on 14.4 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] PAUSED at 893952 after 111s
+[M_milp_econ_cfgonly_v3_sp3000_seed42] resumed at 893952
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 900000 | val ORpen 2.000 | test OR 1.112 ful 99.94 on 14.4 rho 0.95
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 925000 | val ORpen 2.000 | test OR 1.117 ful 99.94 on 14.5 rho 0.96
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 950000 | val ORpen 2.000 | test OR 1.116 ful 99.95 on 14.5 rho 0.95
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 975000 | val ORpen 2.005 | test OR 1.115 ful 99.95 on 14.4 rho 0.95
+[M_milp_econ_cfgonly_v3_sp3000_seed42] 1000000 | val ORpen 2.001 | test OR 1.117 ful 99.96 on 14.5 rho 0.94
+[M_milp_econ_cfgonly_v3_sp3000_seed42] DONE at 1001088 after 67s

@@ -1,0 +1,5 @@
+,gap,gap,pen,pen,OR,OR,ful,ful,fleet,fleet,rho,rho,frontier,frontier,feasible,feasible
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+config,,,,,,,,,,,,,,,,
+v2_sp1000,58.818,11.812,106.58,26.487,1.616,0.059,99.839,0.094,32.03,3.104,0.767,0.048,10.985,1.456,74.667,11.719
+v3_sp3000,47.601,3.716,70.924,15.864,1.537,0.042,99.836,0.14,28.824,1.127,0.862,0.032,3.966,9.839,75.667,18.583

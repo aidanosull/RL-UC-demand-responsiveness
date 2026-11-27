@@ -1,0 +1,12 @@
+g1scratch 42
+g1scratch 43
+g1scratch 44
+g1final 42
+g1final 43
+g1final 44
+baseonly 42
+baseonly 43
+baseonly 44
+cfgonly 42
+cfgonly 43
+cfgonly 44

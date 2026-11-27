@@ -1,0 +1,11 @@
+comparison,metric,diff_pp,ci_lo,ci_hi
+Final configuration vs B2 conservative,gap,-1.05,-1.42,-0.72
+Final configuration vs B2 conservative,penalised gap,-1.7,-3.49,-0.02
+Final configuration vs conservative MILP clean relative (economic training),gap,-0.33,-0.65,-0.06
+Final configuration vs conservative MILP clean relative (economic training),penalised gap,0.16,-1.32,1.47
+Clean relative vs R2 (economic) relative,gap,0.02,-0.31,0.4
+Clean relative vs R2 (economic) relative,penalised gap,-3.86,-6.95,-0.98
+R2 (economic) relative vs R2 (economic),gap,-1.23,-2.04,-0.56
+R2 (economic) relative vs R2 (economic),penalised gap,-1.65,-6.12,2.84
+Final configuration vs rule m=1.2,gap,-4.57,-4.88,-4.29
+Final configuration vs rule m=1.2,penalised gap,-4.91,-6.87,-3.18

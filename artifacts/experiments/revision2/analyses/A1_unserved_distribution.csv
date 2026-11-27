@@ -1,0 +1,10 @@
+policy,runs,feasible_pct,mean,median,p90,p99,max,share_of_demand_max_pct
+MILP optimum,1,100.0,0.01,0.0,0.0,0.21,0.32,
+Rule m=1.0,1,19.0,215.05,120.64,588.66,1027.5,1605.75,
+Rule m=1.1,1,58.0,64.64,0.0,197.53,335.77,546.71,
+Rule m=1.2,1,66.0,29.63,0.0,108.39,235.64,321.78,
+Imitation-only (MILP),1,0.0,2452.63,2269.52,3962.4,5392.66,6858.13,
+B2 conservative,3,67.67,34.03,0.0,109.47,386.62,653.66,
+"Conservative MILP, clean, relative",3,78.33,25.26,0.0,75.8,355.83,714.31,
+Final configuration (best val.),3,71.0,26.34,0.0,104.13,291.6,349.68,
+Final configuration (final),3,75.0,19.0,0.0,64.86,265.91,349.68,

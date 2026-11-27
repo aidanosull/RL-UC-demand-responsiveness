@@ -1,0 +1,233 @@
+inst 0 knn_g: Optimal 45.6s obj 8650566 gap 0.0010 fixed 2227 start 9994919
+inst 0 knn_pg: Time limit reached 100.0s obj 8653558 gap 0.0023 fixed 876 start 9994919
+inst 1 knn_pg: Optimal 15.3s obj 13772761 gap 0.0010 fixed 870 start 14281778
+inst 3 knn_g: Optimal 6.5s obj 15247944 gap 0.0007 fixed 1967 start 15684725
+inst 1 knn_g: Optimal 33.9s obj 13781934 gap 0.0010 fixed 2023 start 14281778
+inst 2 knn_pg: Optimal 4.4s obj 5406113 gap 0.0006 fixed 949 start 14138889
+inst 4 knn_g: Optimal 9.2s obj 17167255 gap 0.0010 fixed 1958 start 17568071
+inst 5 knn_pg: Time limit reached 100.3s obj 8213719 gap 0.0016 fixed 887 start 11956539
+inst 2 knn_g: Optimal 3.2s obj 5427377 gap 0.0001 fixed 2212 start 14138889
+inst 3 knn_pg: Optimal 10.5s obj 15244877 gap 0.0007 fixed 864 start 15684725
+inst 5 knn_g: Optimal 45.5s obj 8209896 gap 0.0010 fixed 2274 start 11956539
+inst 6 knn_pg: Optimal 15.6s obj 11772957 gap 0.0005 fixed 908 start 15053525
+inst 8 knn_g: Optimal 9.5s obj 10675207 gap 0.0008 fixed 2111 start 12667477
+inst 7 knn_g: Optimal 6.0s obj 12433653 gap 0.0004 fixed 2076 start 12802060
+inst 9 knn_pg: Optimal 83.7s obj 12360842 gap 0.0003 fixed 882 start 14316237
+inst 7 knn_pg: Optimal 11.9s obj 12427831 gap 0.0003 fixed 874 start 12802060
+inst 10 knn_g: Optimal 43.1s obj 5883405 gap 0.0003 fixed 2198 start 8959229
+inst 12 knn_g: Optimal 6.5s obj 16008941 gap 0.0005 fixed 1999 start 16459896
+inst 14 knn_g: Optimal 5.1s obj 12637254 gap 0.0007 fixed 2044 start 13001907
+inst 16 knn_g: Optimal 11.7s obj 17066543 gap 0.0001 fixed 1941 start 17526613
+inst 18 knn_g: Optimal 10.5s obj 11208391 gap 0.0006 fixed 2132 start 11587689
+inst 6 knn_g: Optimal 12.9s obj 11776649 gap 0.0006 fixed 2143 start 15053525
+inst 9 knn_g: Optimal 43.0s obj 12374252 gap 0.0010 fixed 2091 start 14316237
+inst 11 knn_g: Optimal 5.2s obj 10984337 gap 0.0009 fixed 2102 start 11295194
+inst 13 knn_g: Optimal 8.1s obj 16609670 gap 0.0002 fixed 1996 start 17088763
+inst 15 knn_g: Optimal 12.5s obj 14885577 gap 0.0002 fixed 2060 start 15323973
+inst 17 knn_g: Optimal 18.8s obj 10581243 gap 0.0010 fixed 2145 start 10877678
+inst 8 knn_pg: Time limit reached 100.0s obj 10693067 gap 0.0024 fixed 886 start 12667477
+inst 10 knn_pg: Time limit reached 100.1s obj 5887854 gap 0.0017 fixed 955 start 8959229
+inst 4 knn_pg: Time limit reached 100.0s obj 17174770 gap 0.0019 fixed 864 start 17568071
+inst 13 knn_pg: Optimal 25.6s obj 16605047 gap 0.0001 fixed 864 start 17088763
+inst 17 knn_pg: Optimal 12.3s obj 10568546 gap 0.0009 fixed 864 start 10877678
+inst 20 knn_g: Optimal 10.9s obj 17505788 gap 0.0002 fixed 1939 start 18081142
+inst 22 knn_g: Optimal 7.4s obj 13918847 gap 0.0003 fixed 1993 start 14384186
+inst 24 knn_g: Optimal 58.1s obj 14049592 gap 0.0010 fixed 1908 start 14757898
+inst 14 knn_pg: Optimal 29.8s obj 12631917 gap 0.0004 fixed 864 start 13001907
+inst 18 knn_pg: Optimal 31.1s obj 11210689 gap 0.0008 fixed 864 start 11587689
+inst 20 knn_pg: Time limit reached 100.0s obj 17528205 gap 0.0018 fixed 864 start 18081142
+inst 12 knn_pg: Optimal 24.1s obj 16006336 gap 0.0005 fixed 869 start 16459896
+inst 16 knn_pg: Optimal 19.8s obj 17068974 gap 0.0005 fixed 864 start 17526613
+inst 19 knn_pg: Optimal 4.8s obj 7059917 gap 0.0005 fixed 892 start 9762594
+inst 21 knn_pg: Optimal 14.5s obj 12530596 gap 0.0004 fixed 911 start 15468159
+inst 23 knn_pg: Optimal 12.7s obj 15775178 gap 0.0007 fixed 864 start 16217712
+inst 25 knn_pg: Optimal 10.8s obj 11564037 gap 0.0004 fixed 812 start 15652183
+inst 21 knn_g: Optimal 6.5s obj 12537791 gap 0.0007 fixed 2145 start 15468159
+inst 25 knn_g: Optimal 5.3s obj 11564658 gap 0.0003 fixed 2023 start 15652183
+inst 27 knn_pg: Time limit reached 100.0s obj 7685539 gap 0.0015 fixed 886 start 10366114
+inst 15 knn_pg: Optimal 19.4s obj 14883584 gap 0.0003 fixed 870 start 15323973
+inst 23 knn_g: Optimal 7.7s obj 15776904 gap 0.0007 fixed 1947 start 16217712
+inst 26 knn_pg: Time limit reached 100.0s obj 10953136 gap 0.0025 fixed 875 start 11777979
+inst 19 knn_g: Optimal 3.1s obj 7058862 gap 0.0001 fixed 2182 start 9762594
+inst 24 knn_pg: Optimal 42.0s obj 14047810 gap 0.0010 fixed 810 start 14757898
+inst 27 knn_g: Optimal 38.8s obj 7688950 gap 0.0010 fixed 2321 start 10366114
+inst 29 knn_g: Optimal 8.2s obj 9284478 gap 0.0007 fixed 2182 start 10885451
+inst 31 knn_g: Optimal 69.3s obj 3605999 gap 0.0007 fixed 2300 start 6687107
+inst 11 knn_pg: Optimal 19.4s obj 10984007 gap 0.0009 fixed 902 start 11295194
+inst 22 knn_pg: Optimal 13.8s obj 13916570 gap 0.0009 fixed 864 start 14384186
+inst 29 knn_pg: Optimal 20.4s obj 9274244 gap 0.0009 fixed 865 start 10885451
+inst 32 knn_g: Optimal 6.6s obj 11412923 gap 0.0004 fixed 2080 start 13689479
+inst 34 knn_g: Optimal 7.7s obj 11996181 gap 0.0005 fixed 2081 start 13136452
+inst 36 knn_g: Optimal 7.8s obj 16616195 gap 0.0007 fixed 1975 start 17033286
+inst 38 knn_g: Optimal 14.4s obj 16001872 gap 0.0010 fixed 1860 start 16989492
+inst 40 knn_g: Optimal 10.4s obj 10572153 gap 0.0010 fixed 2188 start 10983132
+inst 42 knn_g: Optimal 5.6s obj 10954723 gap 0.0007 fixed 2210 start 13035395
+inst 44 knn_g: Optimal 66.2s obj 8603106 gap 0.0010 fixed 2205 start 9196986
+inst 26 knn_g: Optimal 15.3s obj 10938773 gap 0.0010 fixed 2170 start 11777979
+inst 30 knn_g: Optimal 11.5s obj 4282633 gap 0.0007 fixed 2303 start 6388132
+inst 32 knn_pg: Optimal 10.8s obj 11410410 gap 0.0003 fixed 882 start 13689479
+inst 34 knn_pg: Optimal 13.7s obj 11941324 gap 0.0006 fixed 870 start 13136452
+inst 36 knn_pg: Optimal 15.2s obj 16616598 gap 0.0009 fixed 864 start 17033286
+inst 38 knn_pg: Optimal 14.8s obj 15994230 gap 0.0007 fixed 804 start 16989492
+inst 28 knn_g: Optimal 7.3s obj 14647667 gap 0.0004 fixed 2051 start 15960787
+inst 30 knn_pg: Optimal 38.0s obj 4284177 gap 0.0010 fixed 998 start 6388132
+inst 33 knn_g: Optimal 10.0s obj 13386362 gap 0.0001 fixed 2042 start 13761860
+inst 35 knn_g: Optimal 15.6s obj 16090661 gap 0.0007 fixed 1947 start 16575220
+inst 37 knn_g: Optimal 10.1s obj 16461641 gap 0.0010 fixed 1947 start 17190362
+inst 39 knn_g: Optimal 8.6s obj 12901839 gap 0.0007 fixed 2049 start 13398858
+inst 35 knn_pg: Time limit reached 100.3s obj 16100036 gap 0.0015 fixed 864 start 16575220
+inst 33 knn_pg: Optimal 13.0s obj 13388075 gap 0.0005 fixed 875 start 13761860
+inst 40 knn_pg: Time limit reached 100.0s obj 10567304 gap 0.0014 fixed 864 start 10983132
+inst 28 knn_pg: Optimal 17.5s obj 14644188 gap 0.0003 fixed 890 start 15960787
+inst 37 knn_pg: Optimal 18.3s obj 16454131 gap 0.0008 fixed 842 start 17190362
+inst 41 knn_pg: Time limit reached 100.0s obj 6907286 gap 0.0017 fixed 876 start 8791428
+inst 42 knn_pg: Optimal 25.0s obj 10949037 gap 0.0008 fixed 873 start 13035395
+inst 45 knn_g: Optimal 84.3s obj 16804515 gap 0.0005 fixed 1962 start 17253563
+inst 39 knn_pg: Optimal 24.9s obj 12890691 gap 0.0004 fixed 864 start 13398858
+inst 43 knn_pg: Optimal 11.1s obj 4787817 gap 0.0010 fixed 893 start 5018599
+inst 46 knn_g: Optimal 9.7s obj 7686246 gap 0.0010 fixed 2262 start 11426243
+inst 48 knn_g: Optimal 6.5s obj 13817722 gap 0.0007 fixed 1962 start 15726711
+inst 50 knn_g: Optimal 59.3s obj 6015369 gap 0.0010 fixed 2369 start 6567004
+inst 41 knn_g: Optimal 94.0s obj 6910868 gap 0.0010 fixed 2272 start 8791428
+inst 44 knn_pg: Optimal 20.0s obj 8594584 gap 0.0010 fixed 934 start 9196986
+inst 45 knn_pg: Time limit reached 100.0s obj 16851023 gap 0.0037 fixed 864 start 17253563
+inst 46 knn_pg: Optimal 11.8s obj 7678413 gap 0.0007 fixed 864 start 11426243
+inst 49 knn_g: Optimal 51.2s obj 5898200 gap 0.0010 fixed 2222 start 8462674
+inst 51 knn_pg: Optimal 18.4s obj 15019107 gap 0.0007 fixed 846 start 15608719
+inst 53 knn_pg: Optimal 13.1s obj 15365414 gap 0.0005 fixed 864 start 15841377
+inst 55 knn_pg: Optimal 10.8s obj 9933772 gap 0.0006 fixed 853 start 12464908
+inst 43 knn_g: Optimal 5.3s obj 4786941 gap 0.0008 fixed 2314 start 5018599
+inst 47 knn_pg: Optimal 21.4s obj 20879727 gap 0.0010 fixed 848 start 21717521
+inst 50 knn_pg: Time limit reached 100.0s obj 6009225 gap 0.0022 fixed 892 start 6567004
+inst 49 knn_pg: Time limit reached 100.0s obj 5894767 gap 0.0023 fixed 887 start 8462674
+inst 48 knn_pg: Optimal 10.5s obj 13743678 gap 0.0008 fixed 835 start 15726711
+inst 52 knn_pg: Optimal 14.6s obj 7603134 gap 0.0009 fixed 952 start 10355211
+inst 55 knn_g: Optimal 17.8s obj 9943338 gap 0.0010 fixed 2045 start 12464908
+inst 57 knn_pg: Time limit reached 100.0s obj 17707999 gap 0.0026 fixed 864 start 18082846
+inst 47 knn_g: Optimal 10.4s obj 20871424 gap 0.0005 fixed 1810 start 21717521
+inst 52 knn_g: Optimal 9.8s obj 7603094 gap 0.0008 fixed 2253 start 10355211
+inst 54 knn_pg: Optimal 13.5s obj 16836553 gap 0.0009 fixed 864 start 17330234
+inst 57 knn_g: Optimal 10.1s obj 17674645 gap 0.0006 fixed 1988 start 18082846
+inst 59 knn_g: Optimal 32.7s obj 7142506 gap 0.0008 fixed 2322 start 9231374
+inst 61 knn_g: Optimal 8.9s obj 13204322 gap 0.0005 fixed 1934 start 13841815
+inst 63 knn_g: Optimal 75.6s obj 4586133 gap 0.0010 fixed 2331 start 8736591
+inst 54 knn_g: Optimal 6.9s obj 16833926 gap 0.0006 fixed 1981 start 17330234
+inst 31 knn_pg: Time limit reached 100.0s obj 3605691 gap 0.0019 fixed 978 start 6687107
+inst 51 knn_g: Optimal 42.9s obj 15018631 gap 0.0005 fixed 1996 start 15608719
+inst 56 knn_pg: Optimal 74.2s obj 19151239 gap 0.0010 fixed 864 start 19776471
+inst 53 knn_g: Optimal 15.1s obj 15371517 gap 0.0007 fixed 1972 start 15841377
+inst 58 knn_g: Optimal 11.5s obj 12761204 gap 0.0005 fixed 2125 start 13080327
+inst 60 knn_pg: Optimal 12.2s obj 12769270 gap 0.0003 fixed 811 start 15377046
+inst 63 knn_pg: Time limit reached 100.0s obj 4592092 gap 0.0039 fixed 875 start 8736591
+inst 58 knn_pg: Time limit reached 100.1s obj 12769485 gap 0.0013 fixed 875 start 13080327
+inst 60 knn_g: Optimal 6.0s obj 12780560 gap 0.0010 fixed 2052 start 15377046
+inst 64 knn_g: Optimal 15.6s obj 15541991 gap 0.0007 fixed 1992 start 15941181
+inst 66 knn_g: Optimal 9.8s obj 14747510 gap 0.0009 fixed 1904 start 15803405
+inst 68 knn_g: Optimal 12.6s obj 14768955 gap 0.0008 fixed 2024 start 15257624
+inst 70 knn_g: Optimal 13.4s obj 9281972 gap 0.0010 fixed 2221 start 11159840
+inst 72 knn_g: Optimal 17.1s obj 8629368 gap 0.0010 fixed 2247 start 10553607
+inst 74 knn_g: Optimal 30.4s obj 6283906 gap 0.0010 fixed 2271 start 9655134
+inst 56 knn_g: Optimal 13.1s obj 19145490 gap 0.0008 fixed 1884 start 19776471
+inst 61 knn_pg: Optimal 19.4s obj 13198463 gap 0.0003 fixed 859 start 13841815
+inst 64 knn_pg: Time limit reached 100.0s obj 15554020 gap 0.0016 fixed 864 start 15941181
+inst 62 knn_g: Optimal 58.8s obj 17647293 gap 0.0010 fixed 1933 start 18136696
+inst 66 knn_pg: Optimal 17.4s obj 14726749 gap 0.0009 fixed 797 start 15803405
+inst 69 knn_g: Optimal 31.7s obj 8732310 gap 0.0010 fixed 2269 start 9015051
+inst 62 knn_pg: Optimal 94.3s obj 17641203 gap 0.0009 fixed 864 start 18136696
+inst 65 knn_g: Optimal 81.7s obj 4596453 gap 0.0010 fixed 2282 start 9045192
+inst 67 knn_g: Time limit reached 100.0s obj 8459857 gap 0.0027 fixed 2296 start 8737877
+inst 65 knn_pg: Time limit reached 100.0s obj 4599704 gap 0.0017 fixed 958 start 9045192
+inst 59 knn_pg: Optimal 23.2s obj 7128937 gap 0.0010 fixed 884 start 9231374
+inst 68 knn_pg: Optimal 94.9s obj 14767723 gap 0.0008 fixed 869 start 15257624
+inst 71 knn_g: Optimal 8.6s obj 7580561 gap 0.0010 fixed 2266 start 9492046
+inst 73 knn_pg: Optimal 24.0s obj 16052853 gap 0.0010 fixed 864 start 16518176
+inst 76 knn_g: Optimal 9.5s obj 13651056 gap 0.0004 fixed 2035 start 14143816
+inst 78 knn_g: Optimal 49.0s obj 4863922 gap 0.0010 fixed 2328 start 7084819
+inst 80 knn_g: Optimal 6.9s obj 15984520 gap 0.0005 fixed 1997 start 16423098
+inst 69 knn_pg: Optimal 26.4s obj 8722658 gap 0.0010 fixed 873 start 9015051
+inst 72 knn_pg: Time limit reached 100.0s obj 8632700 gap 0.0017 fixed 867 start 10553607
+inst 71 knn_pg: Optimal 22.2s obj 7578746 gap 0.0009 fixed 884 start 9492046
+inst 75 knn_pg: Optimal 11.4s obj 14496109 gap 0.0009 fixed 846 start 15145140
+inst 78 knn_pg: Time limit reached 100.0s obj 4860790 gap 0.0023 fixed 884 start 7084819
+inst 73 knn_g: Optimal 10.1s obj 16054063 gap 0.0009 fixed 1974 start 16518176
+inst 76 knn_pg: Optimal 26.3s obj 13655210 gap 0.0010 fixed 864 start 14143816
+inst 79 knn_g: Optimal 9.4s obj 12602200 gap 0.0009 fixed 2129 start 13108348
+inst 81 knn_pg: Time limit reached 100.0s obj 6790369 gap 0.0035 fixed 882 start 9001810
+inst 70 knn_pg: Optimal 17.0s obj 9279360 gap 0.0010 fixed 864 start 11159840
+inst 77 knn_pg: Optimal 43.2s obj 6362347 gap 0.0010 fixed 939 start 7182807
+inst 82 knn_g: Optimal 6.0s obj 15314450 gap 0.0008 fixed 2115 start 16573707
+inst 84 knn_g: Optimal 6.0s obj 11346483 gap 0.0002 fixed 2085 start 11789204
+inst 86 knn_g: Optimal 7.9s obj 11359150 gap 0.0006 fixed 2076 start 11830331
+inst 88 knn_g: Optimal 6.3s obj 12559666 gap 0.0007 fixed 2092 start 12976194
+inst 90 knn_g: Optimal 7.3s obj 9376816 gap 0.0003 fixed 2259 start 9790355
+inst 92 knn_g: Optimal 44.4s obj 7630705 gap 0.0010 fixed 2277 start 8786064
+inst 75 knn_g: Optimal 6.4s obj 14493418 gap 0.0004 fixed 1906 start 15145140
+inst 80 knn_pg: Optimal 11.6s obj 15980094 gap 0.0004 fixed 864 start 16423098
+inst 83 knn_g: Optimal 66.1s obj 8370404 gap 0.0007 fixed 2223 start 9377916
+inst 85 knn_g: Optimal 76.3s obj 15208829 gap 0.0006 fixed 2007 start 15630313
+inst 74 knn_pg: Optimal 26.8s obj 6275482 gap 0.0010 fixed 913 start 9655134
+inst 79 knn_pg: Optimal 17.1s obj 12596345 gap 0.0006 fixed 871 start 13108348
+inst 82 knn_pg: Optimal 16.6s obj 15293091 gap 0.0006 fixed 864 start 16573707
+inst 84 knn_pg: Optimal 13.3s obj 11348471 gap 0.0007 fixed 864 start 11789204
+inst 86 knn_pg: Optimal 15.1s obj 11355013 gap 0.0006 fixed 865 start 11830331
+inst 83 knn_pg: Time limit reached 100.0s obj 8383938 gap 0.0042 fixed 864 start 9377916
+inst 67 knn_pg: Time limit reached 100.0s obj 8455174 gap 0.0031 fixed 878 start 8737877
+inst 81 knn_g: Optimal 56.9s obj 6774760 gap 0.0010 fixed 2253 start 9001810
+inst 87 knn_pg: Optimal 75.2s obj 10723774 gap 0.0010 fixed 869 start 11206643
+inst 85 knn_pg: Time limit reached 100.0s obj 15235693 gap 0.0031 fixed 864 start 15630313
+inst 88 knn_pg: Optimal 97.6s obj 12555533 gap 0.0005 fixed 864 start 12976194
+inst 91 knn_g: Optimal 6.7s obj 7343781 gap 0.0009 fixed 2207 start 10293967
+inst 87 knn_g: Optimal 8.9s obj 10720155 gap 0.0008 fixed 2154 start 11206643
+inst 90 knn_pg: Optimal 23.3s obj 9381274 gap 0.0009 fixed 876 start 9790355
+inst 93 knn_g: Optimal 12.2s obj 17557513 gap 0.0006 fixed 1957 start 18070846
+inst 95 knn_g: Optimal 9.5s obj 13821690 gap 0.0010 fixed 2103 start 14206254
+inst 97 knn_g: Optimal 13.8s obj 17161828 gap 0.0004 fixed 1947 start 17587091
+inst 99 knn_g: Optimal 6.4s obj 10884106 gap 0.0009 fixed 2114 start 15178044
+inst 91 knn_pg: Optimal 86.2s obj 7342594 gap 0.0010 fixed 887 start 10293967
+inst 94 knn_pg: Optimal 17.3s obj 19248333 gap 0.0006 fixed 842 start 20013806
+inst 77 knn_g: Optimal 23.3s obj 6366158 gap 0.0010 fixed 2243 start 7182807
+inst 92 knn_pg: Optimal 65.8s obj 7621455 gap 0.0010 fixed 864 start 8786064
+inst 95 knn_pg: Optimal 20.2s obj 13816038 gap 0.0007 fixed 865 start 14206254
+inst 89 knn_g: Optimal 13.5s obj 16849325 gap 0.0005 fixed 1965 start 17264321
+inst 93 knn_pg: Optimal 21.9s obj 17555324 gap 0.0006 fixed 864 start 18070846
+inst 96 knn_g: Optimal 8.5s obj 10471164 gap 0.0008 fixed 2198 start 13196322
+inst 98 knn_pg: Optimal 76.9s obj 10256194 gap 0.0010 fixed 864 start 10607187
+inst 89 knn_pg: Time limit reached 100.1s obj 17256673 gap 0.0243 fixed 864 start 17264321
+inst 94 knn_g: Optimal 6.3s obj 19248590 gap 0.0003 fixed 1883 start 20013806
+inst 99 knn_pg: Optimal 32.6s obj 10875601 gap 0.0004 fixed 913 start 15178044
+inst 63 none_vm: Time limit reached 100.0s obj 4583581 gap 0.0022 fixed 0 start nan
+inst 97 knn_pg: Optimal 36.6s obj 17161167 gap 0.0005 fixed 864 start 17587091
+inst 61 none_vm: Optimal 22.8s obj 13199548 gap 0.0003 fixed 0 start nan
+inst 65 none_vm: Time limit reached 100.0s obj 4596584 gap 0.0016 fixed 0 start nan
+inst 62 none_vm: Time limit reached 100.0s obj 17645152 gap 0.0012 fixed 0 start nan
+inst 98 knn_g: Optimal 12.1s obj 10253892 gap 0.0007 fixed 2070 start 10607187
+inst 66 none_vm: Time limit reached 100.2s obj 14735211 gap 0.0014 fixed 0 start nan
+inst 96 knn_pg: Optimal 34.1s obj 10469924 gap 0.0009 fixed 883 start 13196322
+inst 64 none_vm: Time limit reached 100.0s obj 15567450 gap 0.0025 fixed 0 start nan
+inst 60 none_vm: Optimal 15.5s obj 12777733 gap 0.0010 fixed 0 start nan
+inst 68 none_vm: Time limit reached 100.0s obj 14778336 gap 0.0016 fixed 0 start nan
+inst 67 none_vm: Time limit reached 100.0s obj 8477614 gap 0.0058 fixed 0 start nan
+inst 69 none_vm: Time limit reached 100.1s obj 8744725 gap 0.0035 fixed 0 start nan
+inst 72 none_vm: Time limit reached 100.1s obj 8637068 gap 0.0023 fixed 0 start nan
+inst 71 none_vm: Optimal 32.6s obj 7576362 gap 0.0006 fixed 0 start nan
+inst 75 none_vm: Optimal 22.6s obj 14485519 gap 0.0002 fixed 0 start nan
+inst 79 none_vm: Optimal 99.0s obj 12593482 gap 0.0004 fixed 0 start nan
+inst 78 none_vm: Time limit reached 100.0s obj 4856750 gap 0.0025 fixed 0 start nan
+inst 70 none_vm: Time limit reached 100.0s obj 9301125 gap 0.0033 fixed 0 start nan
+inst 76 none_vm: Time limit reached 100.1s obj 13754569 gap 0.0083 fixed 0 start nan
+inst 81 none_vm: Time limit reached 100.0s obj 6784928 gap 0.0026 fixed 0 start nan
+inst 80 none_vm: Time limit reached 100.1s obj 16720717 gap 0.0447 fixed 0 start nan
+inst 82 none_vm: Optimal 26.1s obj 15293548 gap 0.0006 fixed 0 start nan
+inst 86 none_vm: Optimal 29.4s obj 11352461 gap 0.0004 fixed 0 start nan
+inst 90 none_vm: Optimal 24.9s obj 9378542 gap 0.0007 fixed 0 start nan
+inst 94 none_vm: Optimal 22.2s obj 19242447 gap 0.0004 fixed 0 start nan
+inst 84 none_vm: Optimal 18.8s obj 11351167 gap 0.0009 fixed 0 start nan
+inst 89 none_vm: Optimal 26.8s obj 16845695 gap 0.0005 fixed 0 start nan
+inst 85 none_vm: Time limit reached 100.0s obj 15238241 gap 0.0032 fixed 0 start nan
+inst 83 none_vm: Time limit reached 100.0s obj 8389231 gap 0.0048 fixed 0 start nan
+inst 88 none_vm: Time limit reached 100.0s obj 13819925 gap 0.0920 fixed 0 start nan
+inst 91 none_vm: Time limit reached 100.0s obj 7364826 gap 0.0043 fixed 0 start nan
+inst 87 none_vm: Time limit reached 100.1s obj 16397533 gap 0.3469 fixed 0 start nan
+inst 92 none_vm: Optimal 53.2s obj 7622446 gap 0.0010 fixed 0 start nan
+inst 74 none_vm: Optimal 53.9s obj 6277449 gap 0.0010 fixed 0 start nan
+inst 93 none_vm: Time limit reached 100.0s obj 17551005 gap 0.0003 fixed 0 start nan
